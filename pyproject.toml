@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "strands-greenpt"
+version = "0.1.0"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Strands Agents chat model factory for the GreenPT EU API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["strands-agents[openai]>=1.71,<2"]
+
+[project.optional-dependencies]
+test = ["openai==3.76.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/strands_greenpt"]
+
+[project.urls]
+Repository = "https://github.com/Green-PT/strands-greenpt"
